@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>My webpage</title>
+  </head>
+  <body style="background-color: gray;
+               color: white;
+               font-family: Arial, sans-serif;">
+    <header style ="border: 2px solid back">
+      <div>
+        <img src="mylogo.jpg" alt="mylogo" width="50px" height="50px" style="border-radius:50% ;"> 
+      </div>
+      <br>
+      <hr>
+      <h1>Welcome to Belly First <br>
+        Food And Natural drinks
+      </h1>
+      <p>
+        Your Stomach is our concern<br> 
+        and your health our priority.<br>
+        At <strong>Belly First</strong>,<br>
+        we strive to give the best services<br>
+        to our esteemed customers.
+      </p>
+      <br>
+      <button>
+        Call us
+      </button>
+      <button type="button" onclick="location.href='#contact'">
+        Contact us
+      </button>
+      <br>
+      <br>
+      <hr>
+    </header>
+    <main>
+      <section id="about-video">
+        <h2>What We Offer</h2>
+        <p style ="width: 50%;">
+          We serve a carefully curated 
+          selection of wholesome meals and 
+          natural beverages crafted to nourish
+          your body and delight your taste buds.
+          From fresh juices to satisfying dishes,
+          we cater to every craving
+          </p>
+          <video width="200" height="150" controls>
+            <source src="food_showcase.mp4" type="video/mp4" autoplay muted loop controls width="100%" height="100%">
+            Your browser does not support the video .
+          </video>
+        <br>
+        <br>
+        <hr>
+      </section>
+      <section id="gallery">
+        <h2>Our Dishes</h2>
+        <figure>
+          <img src="chatgptimage.png" alt="Image of a delicious dish with natural fruit drinks"width="100%" height="100%">
+        <br>
+        <br> 
+        <figcaption>
+      Our hand picked delicious dishes and natural fruit drinks.
+    </figcaption>
+        </figure>
+        
+      </section>
+         <hr>
+      <section>
+  <h2>Table of Nigerian Delicacies</h2>
+
+  <table border="1">
+    <caption>
+      Tabular Representation of Popular Nigerian (9ja) Foods
+    </caption>
+
+    <thead>
+      <tr>
+        <th colspan="2">Category</th>
+        <th>Food Name</th>
+        <th>Main Ingredient</th>
+        <th>Region Popularity</th>
+        <th>Meal Type</th>
+        <th>Commonly Eaten With</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <!-- Swallows -->
+      <tr>
+        <td rowspan="4" colspan="2">Swallows</td>
+        <td>Garri (Eba)</td>
+        <td>Cassava</td>
+        <td>Nationwide</td>
+        <td>Main Meal</td>
+        <td>Egusi, Okra</td>
+      </tr>
+      <tr>
+        <td>Amala</td>
+        <td>Yam Flour</td>
+        <td>South West</td>
+        <td>Main Meal</td>
+        <td>Ewedu, Gbegiri</td>
+      </tr>
+      <tr>
+        <td>Pounded Yam</td>
+        <td>Yam</td>
+        <td>South</td>
+        <td>Main Meal</td>
+        <td>Egusi, Ogbono</td>
+      </tr>
+      <tr>
+        <td>Fufu</td>
+        <td>Cassava</td>
+        <td>South South</td>
+        <td>Main Meal</td>
+        <td>Banga Soup</td>
+      </tr>
+
+      <!-- Soups -->
+      <tr>
+        <td rowspan="3" colspan="2">Soups</td>
+        <td>Egusi Soup</td>
+        <td>Melon Seeds</td>
+        <td>Nationwide</td>
+        <td>Soup</td>
+        <td>Swallows</td>
+      </tr>
+      <tr>
+        <td>Okra Soup</td>
+        <td>Okra</td>
+        <td>South / North</td>
+        <td>Soup</td>
+        <td>Eba, Fufu</td>
+      </tr>
+      <tr>
+        <td>Banga Soup</td>
+        <td>Palm Nut</td>
+        <td>South South</td>
+        <td>Soup</td>
+        <td>Starch</td>
+      </tr>
+
+      <!-- Rice Dishes -->
+      <tr>
+        <td rowspan="2">Rice Dishes</td>
+        <td rowspan="2">Party Foods</td>
+        <td>Jollof Rice</td>
+        <td>Rice & Tomato</td>
+        <td>Nationwide</td>
+        <td>Main Meal</td>
+        <td>Chicken, Plantain</td>
+      </tr>
+      <tr>
+        <td>Fried Rice</td>
+        <td>Rice & Vegetables</td>
+        <td>Nationwide</td>
+        <td>Main Meal</td>
+        <td>Chicken</td>
+      </tr>
+
+      <!-- Street Food -->
+      <tr>
+        <td colspan="2">Street Foods</td>
+        <td>Suya</td>
+        <td>Beef</td>
+        <td>North</td>
+        <td>Snack</td>
+        <td>Onions, Pepper</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<br>
+<hr>
+
+      <section id="contact">
+        <h2>Contact us</h2>
+        <form action="/submit" method="POST" >
+          <fieldset>
+            <legend>Personal Information</legend>
+            <label>
+            Full Name:
+            <input type="text" id="fullname" placeholder="Full Name" required minlength="10" max="20">
+          </label>
+          <br>
+          <label>
+            Email:
+            <input type="email" id="email" name="email"placeholder="Email" required>
+          </label>
+          <br>
+           <label>
+            Phone Number:
+            <input type="tel" id="phone" name="phone" placeholder="phone Number" required maxlength="11">
+          </label>
+          <br>
+          </fieldset>
+          <fieldset>
+            <legend>Location</legend>
+            <label for="city">City (Lagos)</label>
+            <select id="city" name="city" required>
+              <option value="">--Select your area--</option>
+              <option value="ikeja">Ikeja</option>
+              <option value="victoria-island">Victoria Island</option>
+              <option value="surulere">Surulere</option>
+              <option value="lekki">Lekki</option>
+              <option value="yaba">Yaba</option>
+              <option value="oshodi">Oshodi</option>
+              <option value="maryland">MaryLand</option>
+              <option value="ojota">Ojota</option>
+              <option value="ketu">ketu</option>
+              <option value="ikorodu">Ikorodu</option>
+            </select>
+          </fieldset>
+          <fieldset>
+            <legend>Message</legend>
+            <label for="message">Your Message</label>
+             <textarea id="message" name="message" required maxlength="100" rows="4"></textarea>
+        <br>
+        <h2>How should we Contact You</h2>
+        <input type="radio" id="emailcontact" name="contact">Email<br>
+        <input type="radio" id="phonecontact" name="contact">Phone<br>
+          <input type="radio" id="eithercontact" name="contact">Both<br>
+
+          <h2>How did you hear about Us </h2>
+          <input type="radio" id="friendabout" name="about">Friend<br>
+          <input type="radio" id="onlineabout" name="about">Online<br>
+            <input type="radio" id="otherabout" name="about">Others<br>
+          </fieldset>
+       <button type="submit">Submit</button>
+        </form>
+      </section>
+      <hr>
+      <section>
+        <h2>About</h2>
+        <ul>
+          <li><a href="#">How it works</a></li>
+          <li><a href="#">Featured</a> </li>
+          <li><a href="#">Partnership</a></li>
+          <li><a href="#">Business Relation</a></li>
+        </ul>
+      </section>
+    </main>
+  </body>
+  <footer>
+    <p>&copy; 2025 Belly First.</p>
+  </footer>
+  </html>
